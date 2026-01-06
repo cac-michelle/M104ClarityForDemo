@@ -1,0 +1,15 @@
+{
+  "originHash" : "a70544ee1cf21bff6866d7b55d07a6d863293f8fc3c288d3b2fb6e76ad351c01",
+  "pins" : [
+    {
+      "identity" : "clarity-apps",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/microsoft/clarity-apps.git",
+      "state" : {
+        "revision" : "8849ba4cb6e9abbdeac7d61eb265382c7af19fbe",
+        "version" : "3.4.0"
+      }
+    }
+  ],
+  "version" : 3
+}
